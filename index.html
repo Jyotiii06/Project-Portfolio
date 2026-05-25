@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+        <title> Jyoti Rawat Portfolio</title>
+        <script src="https://cdn.tailwindcss.com"></script>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+        <style>
+            *{
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+                font-family: 'Poppins',sans-serif;
+            }
+            body {
+                background: linear-gradient(to right, #4facfe, #00f2fe);               
+                color: #333;
+                line-height: 1.6;
+            }
+            html{
+                scroll-behaviour: smooth;
+                scroll-padding-top: 80px;
+            }
+            .navbar{
+                background-color: #4338CA;
+                color: white;
+                padding: 15px 40px;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                position: sticky;
+                top: 0;
+                z-index: 100;
+            }
+            .nav-logo a{
+                color: white;
+                font-size: 24px;
+                font-weight: bold;
+                text-decoration: none;
+            }
+            .nav-links{
+                list-style: none;
+                display: flex;
+                gap: 30px;
+                margin: 0;
+                padding: 0;
+            }
+            .nav-links li a{
+                color: rgb(255, 255, 255);
+                text-decoration: none;
+                font-size: 16px;
+            }
+            .nav-links li a:hover{
+                color: rgb(234, 255, 192);
+            }
+            .resume-btn{
+                display: inline-block;
+                background: #4F46E5;
+                color: white;
+                padding: 12px 24px;
+                border-radius: 8px;
+                text-decoration: none;
+                font-weight: 600;
+                margin-top: 16px;
+                transition: 0.3s;
+            }
+            .resume-btn:hover{
+                background: #4338CA;
+                transform: translateY(-2px);
+            }
+            .container {
+                max-width: 900px;
+                margin: 40px auto;
+                padding: 20px;
+            }
+            .header {
+                text-align: center;
+                padding: 60px 20px;
+            }
+            .header img{
+                width: 150px;
+                height: 150px;
+                display: flex;
+                margin: auto;
+            }
+            .header h1 {                
+                font-size: 2.5rem;
+                font-weight: 600;
+            }
+            
+            .card {
+                max-width: 900px;
+                margin: 0 auto;
+                background: #dbeafe;
+                border-radius: 16px;
+                padding: 20px;
+                margin-top: 30px;
+                box-shadow: 0 10px 25px regba(0,0,0,0.06);
+                transition: 0.3s ease;
+            }
+            .card:hover{
+                transform: translateY(-5px);
+                box-shadow: 0 8px 20px #b05da5;
+            }
+            p{
+                color: #0e0505;
+            }
+            .card h2 {
+                font-weight: 700;
+                font-size: 1.6rem;
+                margin-bottom: 15px;
+                color: #a71a1a;
+            }
+            .skills {
+                color: #0e0505;
+                padding: 8px 14px;
+                border-radius: 20px;
+                font-size: 0.9rem;
+            }
+            .footer {
+                text-align: center;
+                margin-top: 40px;
+                color: #0e0505;
+                font-size: 0.9rem;
+            }
+            @media(max-width: 600px) {
+                .header h1 {
+                    font-size: 2rem;
+                }
+            }
+        </style>
+    </head>
+
+    <body>
+        <nav class="navbar">
+            <div class="nav-logo">
+                <a href="#">Personal Portfolio</a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="container">
+            <div class="header" id="home">
+                <img src="profile.jpg" alt="BTS Lover" width="100" height="100">
+                <h1>Jyoti Rawat</h1>
+                <h2>Web Developer @CodSoft | BCA Student</h2>
+                <a href="Jyoti_Rawat_resume.pdf" download="Jyoti_Rawat_resume.pdf" class="resume-btn">Download Resume</a>
+            </div>
+            
+            <div class="card" id="about">
+                <h2>About Me</h2>
+                <p>
+                    Hi, I'm Jyoti Rawat, a BCA Student at Amrapali University Haldwani<br>
+                    Web Development intern at CodSoft building responsive projects.<br>
+                    Passionate about turning ideas into clean , user-friendly websites.<br>
+                    Looking for Tech Internship Opportunities.
+                </p>
+            </div>
+            
+            <div class="card" id="education">
+                <h2>Education</h2>
+                <p>
+                    BCA - Amrapali University, Haldwani  | 2024-2027</br>
+                </p>
+            </div>
+
+            <div class="card" id="skills">
+                <h2>Skills</h2>
+                <div class="skills">
+                    <div class="skill">HTML5</div>
+                    <div class="skill">CSS3</div>
+                    <div class="skill">JavaScript</div>
+                    <div class="skill">Python Programming</div>
+                    <div class="skill">MySQL</div>
+                    <div class="skill">Problem Solving</div>
+                    <div class="skill">Communication</div>
+                </div>
+            </div>
+
+            <div class="card" id="projects">
+                <h2>Projects</h2>
+                <p>
+                    <b>Project 1: Landing Page</b><br>Desc: Mobile-first landing page built during CodSoft Web Development Internship.<br>Tech: HTML, CSS, JavaScript<br>Links: GitHub: <a href="//github.com/Jyotiii06/CODSOFT/tree/main/Task2-Landing-Page">https://github.com/Jyotiii06/CODSOFT/tree/main/Task2-Landing-Page</a><br><br>
+                </p>
+                <p>
+                    <b>Project 2: Calculator</b><br>Desc: Fully responsive calculator with keyboard support.<br>Tech: HTML, CSS, JavaScript<br>Link: GitHub: <a href="//github.com/Jyotiii06/CODSOFT/tree/main/Task3-Calculator">https://github.com/Jyotiii06/CODSOFT/tree/main/Task3-Calculator</a><br><br>
+                </p>
+                <p>
+                    <b>Project 3: Portfolio Website</b><br> Desc: Created a Portfolio as a part of internship project.<br>Tech: HTML, CSS, JavaScript<br>Link: GitHub: <a href="//github.com/Jyotiii06/CODSOFT/tree/main/Task1-Portfolio">https://github.com/Jyotiii06/CODSOFT/tree/main/Task1-Portfolio</a></><br>
+                </p>
+            </div>
+            
+            <div class="card" id="experience">
+                <h2>Experience</h2>
+                <p>
+                    <b>Web Development intern at @CodSoft</b><br>Built 3+ projects and completed tasks during Web Internship duration.<br><br>
+                    <b>Python Programming intern at @CodAlpha</b><br>Built various Python projects and completed assigned tasks dusring Python Internship.
+                </p>
+            </div>
+            
+            <div class="card" id="contact">
+                <h2>Contact</h2>
+                <p>Email: <a href="mailto:jyotiiirawatt08@gmail.com">jyotiiirawatt08@gmail.com</a>
+                    <button onclick="navigator.clipboard.writeText('jyotiiirawatt08');alert('Email copied !')">📩</button>
+                </p>
+                <p>LinkedIn: <a href="https://www.linkedin.com/in/jyoti-rawat-b3189a351" target="_blank">linkedin.com/in/jyoti-rawat-b3189a351</a></p>
+                <p>GitHub: <a href="https://github.com/Jyotiii06">https://github.com/Jyotiii06</a></p>
+            </div>
+            
+            <div class="footer">
+                Designed and built by Jyoti Rawat &copy;2026 - Designed with ❤️
+            </div>
+        </div>
+    </body>
+</html>
+                 
+
+            
+
+
+
+
+
+
+
+
+
